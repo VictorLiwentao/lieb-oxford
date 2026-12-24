@@ -4,6 +4,8 @@
 
 [Paper (10 pages)](lieb-oxford.pdf) · [Main theorem in Lean](ProofAtlas/LiebOxford/Sharp.lean#L21) · [Paper-to-Lean guide](docs/378.md) · [LaTeX](lieb-oxford.tex) · [BibTeX](citation.bib)
 
+[![Palomar registration](https://data.palomar-registry.org/badges/PALOMAR-2026-12-23-000047.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000047) · [6 named theorems in v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000047&version=1) · [Source `d2512c4`](https://github.com/VictorLiwentao/lieb-oxford/tree/d2512c481841e8ebe75f406085d3b023eaf06854) · Statement dependencies: Mathlib only
+
 How negative can the indirect Coulomb energy of a system of particles be? The sharp Lieb–Oxford constant is the smallest number $C$ for which
 
 $$
